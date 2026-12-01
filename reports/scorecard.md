@@ -1,44 +1,44 @@
 # Forecaster scorecard
 
-Generated 2026-11-30T05:02:06+00:00. Lower Brier and log loss are better.
+Generated 2026-12-01T05:02:25+00:00. Lower Brier and log loss are better.
 
-Questions collected: 375. Resolved yes/no: 77. Voided: 2.
+Questions collected: 390. Resolved yes/no: 103. Voided: 2.
 
 ## Agreement check (no waiting needed)
 
-On 179 liquid markets, v0 sits on average **9.2 points** from the market price recorded at collection. This catches broken changes; it is not a reason to ship one.
+On 186 liquid markets, v0 sits on average **9.1 points** from the market price recorded at collection. This catches broken changes; it is not a reason to ship one.
 
 ## v0: all resolved questions
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 77 | 0.2153 | 0.624 | |
-| v0 (median) | 77 | 0.2339 | 0.682 | +0.0187 (-0.0101 to +0.0468) |
-| v0, mean of log-odds | 77 | 0.2343 | 0.684 | +0.0190 (-0.0097 to +0.0474) |
-| v0, capped 2-98% | 77 | 0.2340 | 0.682 | +0.0187 (-0.0101 to +0.0468) |
-| v0 + Platt scaling (5-fold CV) | 77 | 0.2213 | 0.630 | +0.0060 (-0.0215 to +0.0312) |
+| Market price at collection | 103 | 0.1864 | 0.547 | |
+| v0 (median) | 103 | 0.2014 | 0.591 | +0.0150 (-0.0081 to +0.0385) |
+| v0, mean of log-odds | 103 | 0.2019 | 0.593 | +0.0156 (-0.0077 to +0.0390) |
+| v0, capped 2-98% | 103 | 0.2014 | 0.591 | +0.0150 (-0.0081 to +0.0385) |
+| v0 + Platt scaling (5-fold CV) | 103 | 0.1993 | 0.579 | +0.0129 (-0.0079 to +0.0332) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 33 | 0.2201 | 0.657 | |
-| v0 | 33 | 0.2543 | 0.758 | +0.0342 (+0.0010 to +0.0699) |
+| Market price at collection | 40 | 0.1883 | 0.572 | |
+| v0 | 40 | 0.2200 | 0.661 | +0.0317 (+0.0047 to +0.0609) |
 
 ### v0: thin markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 44 | 0.2116 | 0.599 | |
-| v0 | 44 | 0.2187 | 0.625 | +0.0071 (-0.0371 to +0.0514) |
+| Market price at collection | 63 | 0.1851 | 0.530 | |
+| v0 | 63 | 0.1896 | 0.546 | +0.0044 (-0.0279 to +0.0379) |
 
 ### v0: calibration
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 18 | 4% | 17% |
-| 10-30% | 18 | 15% | 44% |
-| 30-50% | 14 | 38% | 57% |
-| 50-70% | 18 | 57% | 50% |
-| 70-90% | 7 | 78% | 71% |
-| 90-100% | 2 | 97% | 100% |
+| 0-10% | 26 | 4% | 12% |
+| 10-30% | 26 | 16% | 38% |
+| 30-50% | 16 | 39% | 56% |
+| 50-70% | 20 | 57% | 45% |
+| 70-90% | 9 | 78% | 78% |
+| 90-100% | 6 | 95% | 100% |
