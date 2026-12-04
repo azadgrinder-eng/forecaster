@@ -1,72 +1,72 @@
-== 2026-12-03T04:24:15+00:00 daily run
+== 2026-12-04T04:24:02+00:00 daily run
 Resolving…
-Resolved 9 of 264 open questions.
+Resolved 6 of 270 open questions.
 Collecting…
   Manifold: failed (400 Client Error: Bad Request for url: https://api.manifold.markets/v0/search-markets?term=&filter=open&contractType=BINARY&sort=close-date&limit=1000&offset=2000)
-  Polymarket: 3625 eligible markets
-  Kalshi: 6792 eligible markets
+  Polymarket: 3561 eligible markets
+  Kalshi: 6639 eligible markets
   Manifold: retrying in 5 minutes…
   Manifold: failed again (400 Client Error: Bad Request for url: https://api.manifold.markets/v0/search-markets?term=&filter=open&contractType=BINARY&sort=close-date&limit=1000&offset=2000); skipping it today
 Collected 15 new questions (8 liquid, 7 thin).
 Forecasting 15 questions with opus (5 samples each)…
-  kalshi:KXITFMATCH-26DEC01LONKIM-LON: 28.0% (market at collection 25.0%)
-  polymarket:692259: 5.0% (market at collection 4.0%)
-  polymarket:7521347: 93.0% (market at collection 41.5%)
-  kalshi:KXMARALAGO-27-JFIS: 3.0% (market at collection 3.0%)
-  kalshi:KXFERT-26-1400: 1.0% (market at collection 6.0%)
-  polymarket:7277635: 42.0% (market at collection 50.5%)
-  kalshi:KXCPICOREYOY-26DEC-T2.7: 86.0% (market at collection 92.0%)
-  polymarket:7319585: 30.0% (market at collection 31.0%)
-  kalshi:KXRAINLVM-26DEC-3: 3.0% (market at collection 9.0%)
-  polymarket:701579: 3.0% (market at collection 5.2%)
-  kalshi:KXMLSWEST-26-SJ: 7.0% (market at collection 6.5%)
-  polymarket:1296001: 91.0% (market at collection 93.8%)
-  kalshi:KXUSDJPYEVENT-15JAN270930-T15825: 57.0% (market at collection 77.5%)
-  polymarket:1301552: 8.0% (market at collection 7.5%)
-  kalshi:KXMULLINANNOUNCEOUT-26NOV-27JAN01: 11.0% (market at collection 11.5%)
-Plan usage this run: 90 Claude calls (≈$15.47 at API prices, not billed on a plan)
+  kalshi:KXINXMINY-01JAN2027-6100.01: 1.5% (market at collection 3.4%)
+  kalshi:KXMICHELINLOSE-NYC14DEC26LOSE-LEBERNARDIN: 3.5% (market at collection 4.5%)
+  polymarket:7482998: 4.0% (market at collection 50.5%)
+  polymarket:5375148: 7.0% (market at collection 7.5%)
+  kalshi:KXITFMATCH-26DEC04GAGGUA-GUA: 20.0% (market at collection 7.5%)
+  kalshi:KXLLM1-26DEC31-GOOG: 85.0% (market at collection 87.3%)
+  polymarket:637457: 5.0% (market at collection 4.0%)
+  polymarket:7359728: 15.0% (market at collection 15.0%)
+  kalshi:KXEFOOTBALLGAME-26DEC032346DEXYJOSH-DEXY: 38.0% (market at collection 12.5%)
+  kalshi:KXFDAAPPROVALPSYCHEDELIC-27-ANYPSYCH: 5.0% (market at collection 10.5%)
+  polymarket:1349167: 6.0% (market at collection 5.0%)
+  polymarket:4567030: 37.0% (market at collection 51.0%)
+  kalshi:KXFSFRIDAYTOP-26DEC04T5-PMUN: 7.0% (market at collection 4.5%)
+  kalshi:KXPUTINUSA-26SEP21-JAN01: 18.0% (market at collection 9.0%)
+  polymarket:676842: 15.0% (market at collection 6.5%)
+Plan usage this run: 90 Claude calls (≈$15.19 at API prices, not billed on a plan)
 # Forecaster scorecard
 
-Generated 2026-12-03T05:02:03+00:00. Lower Brier and log loss are better.
+Generated 2026-12-04T04:59:43+00:00. Lower Brier and log loss are better.
 
-Questions collected: 420. Resolved yes/no: 148. Voided: 2.
+Questions collected: 435. Resolved yes/no: 154. Voided: 2.
 
 ## Agreement check (no waiting needed)
 
-On 201 liquid markets, v0 sits on average **8.9 points** from the market price recorded at collection. This catches broken changes; it is not a reason to ship one.
+On 209 liquid markets, v0 sits on average **8.7 points** from the market price recorded at collection. This catches broken changes; it is not a reason to ship one.
 
 ## v0: all resolved questions
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 148 | 0.1626 | 0.483 | |
-| v0 (median) | 148 | 0.1645 | 0.492 | +0.0019 (-0.0186 to +0.0218) |
-| v0, mean of log-odds | 148 | 0.1651 | 0.494 | +0.0025 (-0.0179 to +0.0224) |
-| v0, capped 2-98% | 148 | 0.1645 | 0.492 | +0.0019 (-0.0186 to +0.0218) |
-| v0 + Platt scaling (5-fold CV) | 148 | 0.1661 | 0.500 | +0.0035 (-0.0165 to +0.0229) |
+| Market price at collection | 154 | 0.1567 | 0.468 | |
+| v0 (median) | 154 | 0.1676 | 0.499 | +0.0109 (-0.0107 to +0.0326) |
+| v0, mean of log-odds | 154 | 0.1682 | 0.501 | +0.0114 (-0.0102 to +0.0334) |
+| v0, capped 2-98% | 154 | 0.1676 | 0.499 | +0.0109 (-0.0106 to +0.0326) |
+| v0 + Platt scaling (5-fold CV) | 154 | 0.1699 | 0.505 | +0.0131 (-0.0075 to +0.0335) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 63 | 0.1291 | 0.415 | |
-| v0 | 63 | 0.1562 | 0.488 | +0.0271 (+0.0081 to +0.0484) |
+| Market price at collection | 65 | 0.1252 | 0.404 | |
+| v0 | 65 | 0.1640 | 0.506 | +0.0388 (+0.0155 to +0.0642) |
 
 ### v0: thin markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 85 | 0.1874 | 0.534 | |
-| v0 | 85 | 0.1706 | 0.495 | -0.0168 (-0.0495 to +0.0146) |
+| Market price at collection | 89 | 0.1798 | 0.515 | |
+| v0 | 89 | 0.1703 | 0.494 | -0.0095 (-0.0430 to +0.0216) |
 
 ### v0: calibration
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 46 | 4% | 7% |
-| 10-30% | 37 | 17% | 30% |
+| 0-10% | 47 | 4% | 6% |
+| 10-30% | 38 | 17% | 32% |
 | 30-50% | 22 | 38% | 45% |
-| 50-70% | 25 | 57% | 36% |
-| 70-90% | 10 | 79% | 80% |
+| 50-70% | 28 | 57% | 39% |
+| 70-90% | 11 | 79% | 82% |
 | 90-100% | 8 | 96% | 100% |
 
