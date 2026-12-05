@@ -1,35 +1,35 @@
-== 2026-12-04T04:24:02+00:00 daily run
+== 2026-12-05T04:23:46+00:00 daily run
 Resolving…
-Resolved 6 of 270 open questions.
+Resolved 11 of 279 open questions.
 Collecting…
   Manifold: failed (400 Client Error: Bad Request for url: https://api.manifold.markets/v0/search-markets?term=&filter=open&contractType=BINARY&sort=close-date&limit=1000&offset=2000)
-  Polymarket: 3561 eligible markets
-  Kalshi: 6639 eligible markets
+  Polymarket: 3634 eligible markets
+  Kalshi: 7383 eligible markets
   Manifold: retrying in 5 minutes…
   Manifold: failed again (400 Client Error: Bad Request for url: https://api.manifold.markets/v0/search-markets?term=&filter=open&contractType=BINARY&sort=close-date&limit=1000&offset=2000); skipping it today
 Collected 15 new questions (8 liquid, 7 thin).
 Forecasting 15 questions with opus (5 samples each)…
-  kalshi:KXINXMINY-01JAN2027-6100.01: 1.5% (market at collection 3.4%)
-  kalshi:KXMICHELINLOSE-NYC14DEC26LOSE-LEBERNARDIN: 3.5% (market at collection 4.5%)
-  polymarket:7482998: 4.0% (market at collection 50.5%)
-  polymarket:5375148: 7.0% (market at collection 7.5%)
-  kalshi:KXITFMATCH-26DEC04GAGGUA-GUA: 20.0% (market at collection 7.5%)
-  kalshi:KXLLM1-26DEC31-GOOG: 85.0% (market at collection 87.3%)
-  polymarket:637457: 5.0% (market at collection 4.0%)
-  polymarket:7359728: 15.0% (market at collection 15.0%)
-  kalshi:KXEFOOTBALLGAME-26DEC032346DEXYJOSH-DEXY: 38.0% (market at collection 12.5%)
-  kalshi:KXFDAAPPROVALPSYCHEDELIC-27-ANYPSYCH: 5.0% (market at collection 10.5%)
-  polymarket:1349167: 6.0% (market at collection 5.0%)
-  polymarket:4567030: 37.0% (market at collection 51.0%)
-  kalshi:KXFSFRIDAYTOP-26DEC04T5-PMUN: 7.0% (market at collection 4.5%)
-  kalshi:KXPUTINUSA-26SEP21-JAN01: 18.0% (market at collection 9.0%)
-  polymarket:676842: 15.0% (market at collection 6.5%)
-Plan usage this run: 90 Claude calls (≈$15.19 at API prices, not billed on a plan)
+  research failed for kalshi:KXAPTROT-26DEC1708-T2000: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNCAAWBTOPAPRANK-26DEC07T5-ARIZ: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:665224: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:5178322: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNBAFRANCHISECOST-31DEC26LV-B8: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFLWINS-27DET-11: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:4713962: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:5230614: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXPHLHOME-30NOV26-GT225250: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFLWINS-27PIT-9: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:1426252: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:2698546: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXMEDIAGUESTKIMMEL-27-RYA: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXAISPIKE-27-1550: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:665243: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+Plan usage this run: 0 Claude calls (≈$0.00 at API prices, not billed on a plan)
 # Forecaster scorecard
 
-Generated 2026-12-04T04:59:43+00:00. Lower Brier and log loss are better.
+Generated 2026-12-05T04:32:00+00:00. Lower Brier and log loss are better.
 
-Questions collected: 435. Resolved yes/no: 154. Voided: 2.
+Questions collected: 450. Resolved yes/no: 164. Voided: 3.
 
 ## Agreement check (no waiting needed)
 
@@ -39,34 +39,34 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 154 | 0.1567 | 0.468 | |
-| v0 (median) | 154 | 0.1676 | 0.499 | +0.0109 (-0.0107 to +0.0326) |
-| v0, mean of log-odds | 154 | 0.1682 | 0.501 | +0.0114 (-0.0102 to +0.0334) |
-| v0, capped 2-98% | 154 | 0.1676 | 0.499 | +0.0109 (-0.0106 to +0.0326) |
-| v0 + Platt scaling (5-fold CV) | 154 | 0.1699 | 0.505 | +0.0131 (-0.0075 to +0.0335) |
+| Market price at collection | 164 | 0.1591 | 0.475 | |
+| v0 (median) | 164 | 0.1700 | 0.509 | +0.0109 (-0.0093 to +0.0311) |
+| v0, mean of log-odds | 164 | 0.1707 | 0.511 | +0.0116 (-0.0087 to +0.0320) |
+| v0, capped 2-98% | 164 | 0.1701 | 0.509 | +0.0109 (-0.0092 to +0.0311) |
+| v0 + Platt scaling (5-fold CV) | 164 | 0.1732 | 0.516 | +0.0141 (-0.0051 to +0.0330) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 65 | 0.1252 | 0.404 | |
-| v0 | 65 | 0.1640 | 0.506 | +0.0388 (+0.0155 to +0.0642) |
+| Market price at collection | 68 | 0.1452 | 0.454 | |
+| v0 | 68 | 0.1815 | 0.556 | +0.0363 (+0.0131 to +0.0614) |
 
 ### v0: thin markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 89 | 0.1798 | 0.515 | |
-| v0 | 89 | 0.1703 | 0.494 | -0.0095 (-0.0430 to +0.0216) |
+| Market price at collection | 96 | 0.1690 | 0.490 | |
+| v0 | 96 | 0.1619 | 0.475 | -0.0071 (-0.0375 to +0.0221) |
 
 ### v0: calibration
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 47 | 4% | 6% |
-| 10-30% | 38 | 17% | 32% |
-| 30-50% | 22 | 38% | 45% |
+| 0-10% | 50 | 5% | 8% |
+| 10-30% | 41 | 17% | 32% |
+| 30-50% | 24 | 37% | 42% |
 | 50-70% | 28 | 57% | 39% |
-| 70-90% | 11 | 79% | 82% |
+| 70-90% | 13 | 79% | 85% |
 | 90-100% | 8 | 96% | 100% |
 

@@ -160,3 +160,14 @@
 {"qid": "kalshi:KXNICOTINEARRAY-26DEC03-T125", "outcome": "yes", "resolved_seen_at": "2026-12-04T04:24:35+00:00"}
 {"qid": "kalshi:KXCOCACOLAPOS-26DEC03-T100", "outcome": "yes", "resolved_seen_at": "2026-12-04T04:25:06+00:00"}
 {"qid": "kalshi:KXDRPEPPERPOS-26DEC03-T99", "outcome": "no", "resolved_seen_at": "2026-12-04T04:25:07+00:00"}
+{"qid": "polymarket:4171016", "outcome": "no", "resolved_seen_at": "2026-12-05T04:23:52+00:00"}
+{"qid": "manifold:lqusqN26pZ", "outcome": "no", "resolved_seen_at": "2026-12-05T04:23:58+00:00"}
+{"qid": "kalshi:KXBTCMINY-27JAN01-45000.00", "outcome": "yes", "resolved_seen_at": "2026-12-05T04:24:29+00:00"}
+{"qid": "polymarket:1068623", "outcome": "yes", "resolved_seen_at": "2026-12-05T04:24:34+00:00"}
+{"qid": "polymarket:5997664", "outcome": "yes", "resolved_seen_at": "2026-12-05T04:24:43+00:00"}
+{"qid": "polymarket:701502", "outcome": "yes", "resolved_seen_at": "2026-12-05T04:24:59+00:00"}
+{"qid": "kalshi:KXITFMATCH-26DEC01LONKIM-LON", "outcome": "no", "resolved_seen_at": "2026-12-05T04:25:31+00:00"}
+{"qid": "polymarket:7482998", "outcome": "void", "resolved_seen_at": "2026-12-05T04:25:40+00:00"}
+{"qid": "kalshi:KXITFMATCH-26DEC04GAGGUA-GUA", "outcome": "no", "resolved_seen_at": "2026-12-05T04:25:41+00:00"}
+{"qid": "kalshi:KXEFOOTBALLGAME-26DEC032346DEXYJOSH-DEXY", "outcome": "no", "resolved_seen_at": "2026-12-05T04:25:43+00:00"}
+{"qid": "kalshi:KXFSFRIDAYTOP-26DEC04T5-PMUN", "outcome": "no", "resolved_seen_at": "2026-12-05T04:25:45+00:00"}
