@@ -1,8 +1,8 @@
 # Forecaster scorecard
 
-Generated 2026-12-08T04:32:03+00:00. Lower Brier and log loss are better.
+Generated 2026-12-09T04:32:01+00:00. Lower Brier and log loss are better.
 
-Questions collected: 495. Resolved yes/no: 188. Voided: 4.
+Questions collected: 510. Resolved yes/no: 199. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
@@ -12,11 +12,11 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 185 | 0.1600 | 0.476 | |
-| v0 (median) | 185 | 0.1680 | 0.501 | +0.0080 (-0.0120 to +0.0280) |
-| v0, mean of log-odds | 185 | 0.1688 | 0.504 | +0.0088 (-0.0113 to +0.0289) |
-| v0, capped 2-98% | 185 | 0.1680 | 0.502 | +0.0080 (-0.0120 to +0.0281) |
-| v0 + Platt scaling (5-fold CV) | 185 | 0.1674 | 0.499 | +0.0074 (-0.0115 to +0.0265) |
+| Market price at collection | 194 | 0.1610 | 0.478 | |
+| v0 (median) | 194 | 0.1664 | 0.497 | +0.0054 (-0.0144 to +0.0259) |
+| v0, mean of log-odds | 194 | 0.1674 | 0.500 | +0.0064 (-0.0135 to +0.0268) |
+| v0, capped 2-98% | 194 | 0.1665 | 0.498 | +0.0055 (-0.0144 to +0.0259) |
+| v0 + Platt scaling (5-fold CV) | 194 | 0.1659 | 0.494 | +0.0050 (-0.0143 to +0.0239) |
 
 ### v0: liquid markets
 
@@ -29,16 +29,16 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 107 | 0.1734 | 0.501 | |
-| v0 | 107 | 0.1597 | 0.469 | -0.0137 (-0.0448 to +0.0152) |
+| Market price at collection | 116 | 0.1740 | 0.503 | |
+| v0 | 116 | 0.1577 | 0.465 | -0.0163 (-0.0466 to +0.0137) |
 
 ### v0: calibration
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 56 | 5% | 7% |
-| 10-30% | 45 | 17% | 29% |
-| 30-50% | 30 | 38% | 50% |
-| 50-70% | 33 | 58% | 45% |
+| 0-10% | 58 | 4% | 7% |
+| 10-30% | 47 | 17% | 28% |
+| 30-50% | 33 | 38% | 48% |
+| 50-70% | 35 | 58% | 46% |
 | 70-90% | 13 | 79% | 85% |
 | 90-100% | 8 | 96% | 100% |
