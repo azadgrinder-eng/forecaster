@@ -243,3 +243,9 @@
 {"qid": "kalshi:KXGAMEAWARDS-BNAR-GRA", "outcome": "yes", "resolved_seen_at": "2026-12-12T04:25:14+00:00"}
 {"qid": "polymarket:7335889", "outcome": "yes", "resolved_seen_at": "2026-12-12T04:25:16+00:00"}
 {"qid": "kalshi:KXAAAGASCDIN-26DEC11-LD", "outcome": "no", "resolved_seen_at": "2026-12-12T04:25:39+00:00"}
+{"qid": "kalshi:KXGOVTSHUTDOWN-26DEC12", "outcome": "no", "resolved_seen_at": "2026-12-13T04:23:42+00:00"}
+{"qid": "kalshi:KXNCAAFAWARD-26MAXW-DBIS", "outcome": "no", "resolved_seen_at": "2026-12-13T04:24:23+00:00"}
+{"qid": "polymarket:4412200", "outcome": "yes", "resolved_seen_at": "2026-12-13T04:24:24+00:00"}
+{"qid": "polymarket:4412321", "outcome": "no", "resolved_seen_at": "2026-12-13T04:24:49+00:00"}
+{"qid": "polymarket:7521347", "outcome": "yes", "resolved_seen_at": "2026-12-13T04:24:53+00:00"}
+{"qid": "kalshi:KXNCAAFAWARD-26DOAK-AFLO", "outcome": "yes", "resolved_seen_at": "2026-12-13T04:25:45+00:00"}
