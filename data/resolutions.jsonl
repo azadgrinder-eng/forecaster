@@ -249,3 +249,7 @@
 {"qid": "polymarket:4412321", "outcome": "no", "resolved_seen_at": "2026-12-13T04:24:49+00:00"}
 {"qid": "polymarket:7521347", "outcome": "yes", "resolved_seen_at": "2026-12-13T04:24:53+00:00"}
 {"qid": "kalshi:KXNCAAFAWARD-26DOAK-AFLO", "outcome": "yes", "resolved_seen_at": "2026-12-13T04:25:45+00:00"}
+{"qid": "polymarket:3848305", "outcome": "no", "resolved_seen_at": "2026-12-14T04:24:00+00:00"}
+{"qid": "kalshi:KXNFLGAME-26DEC13KCCIN-KC", "outcome": "no", "resolved_seen_at": "2026-12-14T04:25:15+00:00"}
+{"qid": "kalshi:KXNFLSPREAD-26DEC13TENDET-DET8", "outcome": "no", "resolved_seen_at": "2026-12-14T04:25:23+00:00"}
+{"qid": "kalshi:KXPGATOUR-PGTQPBKF26-CKIR", "outcome": "no", "resolved_seen_at": "2026-12-14T04:25:40+00:00"}
