@@ -1,8 +1,8 @@
 # Forecaster scorecard
 
-Generated 2026-12-16T04:34:03+00:00. Lower Brier and log loss are better.
+Generated 2026-12-17T04:33:26+00:00. Lower Brier and log loss are better.
 
-Questions collected: 615. Resolved yes/no: 252. Voided: 4.
+Questions collected: 630. Resolved yes/no: 254. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
@@ -12,18 +12,18 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 236 | 0.1583 | 0.475 | |
-| v0 (median) | 236 | 0.1618 | 0.491 | +0.0034 (-0.0140 to +0.0206) |
-| v0, mean of log-odds | 236 | 0.1627 | 0.494 | +0.0044 (-0.0130 to +0.0216) |
-| v0, capped 2-98% | 236 | 0.1618 | 0.492 | +0.0035 (-0.0139 to +0.0207) |
-| v0 + Platt scaling (5-fold CV) | 236 | 0.1631 | 0.494 | +0.0048 (-0.0120 to +0.0214) |
+| Market price at collection | 237 | 0.1606 | 0.481 | |
+| v0 (median) | 237 | 0.1633 | 0.495 | +0.0027 (-0.0147 to +0.0202) |
+| v0, mean of log-odds | 237 | 0.1642 | 0.498 | +0.0036 (-0.0140 to +0.0211) |
+| v0, capped 2-98% | 237 | 0.1634 | 0.495 | +0.0028 (-0.0147 to +0.0202) |
+| v0 + Platt scaling (5-fold CV) | 237 | 0.1631 | 0.491 | +0.0025 (-0.0146 to +0.0192) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 101 | 0.1455 | 0.455 | |
-| v0 | 101 | 0.1790 | 0.549 | +0.0335 (+0.0150 to +0.0533) |
+| Market price at collection | 102 | 0.1509 | 0.468 | |
+| v0 | 102 | 0.1825 | 0.556 | +0.0316 (+0.0139 to +0.0515) |
 
 ### v0: thin markets
 
@@ -37,7 +37,7 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
 | 0-10% | 71 | 4% | 8% |
-| 10-30% | 57 | 18% | 28% |
+| 10-30% | 58 | 18% | 29% |
 | 30-50% | 37 | 38% | 46% |
 | 50-70% | 37 | 58% | 43% |
 | 70-90% | 24 | 79% | 92% |
