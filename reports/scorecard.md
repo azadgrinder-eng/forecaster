@@ -1,8 +1,8 @@
 # Forecaster scorecard
 
-Generated 2026-12-17T04:33:26+00:00. Lower Brier and log loss are better.
+Generated 2026-12-18T04:33:49+00:00. Lower Brier and log loss are better.
 
-Questions collected: 630. Resolved yes/no: 254. Voided: 4.
+Questions collected: 645. Resolved yes/no: 267. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
@@ -12,33 +12,33 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 237 | 0.1606 | 0.481 | |
-| v0 (median) | 237 | 0.1633 | 0.495 | +0.0027 (-0.0147 to +0.0202) |
-| v0, mean of log-odds | 237 | 0.1642 | 0.498 | +0.0036 (-0.0140 to +0.0211) |
-| v0, capped 2-98% | 237 | 0.1634 | 0.495 | +0.0028 (-0.0147 to +0.0202) |
-| v0 + Platt scaling (5-fold CV) | 237 | 0.1631 | 0.491 | +0.0025 (-0.0146 to +0.0192) |
+| Market price at collection | 243 | 0.1662 | 0.497 | |
+| v0 (median) | 243 | 0.1682 | 0.510 | +0.0020 (-0.0159 to +0.0190) |
+| v0, mean of log-odds | 243 | 0.1689 | 0.512 | +0.0027 (-0.0153 to +0.0198) |
+| v0, capped 2-98% | 243 | 0.1682 | 0.510 | +0.0020 (-0.0158 to +0.0190) |
+| v0 + Platt scaling (5-fold CV) | 243 | 0.1692 | 0.507 | +0.0029 (-0.0140 to +0.0192) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 102 | 0.1509 | 0.468 | |
-| v0 | 102 | 0.1825 | 0.556 | +0.0316 (+0.0139 to +0.0515) |
+| Market price at collection | 103 | 0.1565 | 0.482 | |
+| v0 | 103 | 0.1893 | 0.578 | +0.0328 (+0.0140 to +0.0520) |
 
 ### v0: thin markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 135 | 0.1679 | 0.490 | |
-| v0 | 135 | 0.1489 | 0.448 | -0.0191 (-0.0460 to +0.0068) |
+| Market price at collection | 140 | 0.1733 | 0.507 | |
+| v0 | 140 | 0.1526 | 0.459 | -0.0207 (-0.0468 to +0.0056) |
 
 ### v0: calibration
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 71 | 4% | 8% |
-| 10-30% | 58 | 18% | 29% |
-| 30-50% | 37 | 38% | 46% |
-| 50-70% | 37 | 58% | 43% |
-| 70-90% | 24 | 79% | 92% |
+| 0-10% | 72 | 4% | 10% |
+| 10-30% | 59 | 18% | 29% |
+| 30-50% | 39 | 38% | 44% |
+| 50-70% | 38 | 58% | 45% |
+| 70-90% | 25 | 79% | 88% |
 | 90-100% | 10 | 96% | 100% |
