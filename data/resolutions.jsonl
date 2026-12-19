@@ -275,3 +275,8 @@
 {"qid": "kalshi:KXNCAAFAWARD-26EDDI-SSAT", "outcome": "no", "resolved_seen_at": "2026-12-18T04:26:00+00:00"}
 {"qid": "kalshi:KXSAUDIPLGAME-26DEC17HILABH-HIL", "outcome": "yes", "resolved_seen_at": "2026-12-18T04:26:01+00:00"}
 {"qid": "polymarket:2300265", "outcome": "yes", "resolved_seen_at": "2026-12-18T04:26:44+00:00"}
+{"qid": "kalshi:KXFDAAPPROVE-CAG-27JAN01", "outcome": "yes", "resolved_seen_at": "2026-12-19T04:23:45+00:00"}
+{"qid": "polymarket:7179315", "outcome": "no", "resolved_seen_at": "2026-12-19T04:24:40+00:00"}
+{"qid": "polymarket:7359728", "outcome": "no", "resolved_seen_at": "2026-12-19T04:24:48+00:00"}
+{"qid": "kalshi:KXNCAAFSPREAD-26DEC18CONNFAU-CONN18", "outcome": "yes", "resolved_seen_at": "2026-12-19T04:25:42+00:00"}
+{"qid": "kalshi:KXFT-26-SAM", "outcome": "no", "resolved_seen_at": "2026-12-19T04:25:45+00:00"}
