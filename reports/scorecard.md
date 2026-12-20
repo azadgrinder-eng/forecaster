@@ -1,8 +1,8 @@
 # Forecaster scorecard
 
-Generated 2026-12-19T04:34:52+00:00. Lower Brier and log loss are better.
+Generated 2026-12-20T04:33:55+00:00. Lower Brier and log loss are better.
 
-Questions collected: 660. Resolved yes/no: 272. Voided: 4.
+Questions collected: 675. Resolved yes/no: 278. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
@@ -12,18 +12,18 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 246 | 0.1644 | 0.492 | |
-| v0 (median) | 246 | 0.1664 | 0.505 | +0.0021 (-0.0154 to +0.0194) |
-| v0, mean of log-odds | 246 | 0.1671 | 0.508 | +0.0028 (-0.0148 to +0.0201) |
-| v0, capped 2-98% | 246 | 0.1664 | 0.506 | +0.0021 (-0.0154 to +0.0194) |
-| v0 + Platt scaling (5-fold CV) | 246 | 0.1685 | 0.507 | +0.0041 (-0.0127 to +0.0209) |
+| Market price at collection | 247 | 0.1637 | 0.490 | |
+| v0 (median) | 247 | 0.1658 | 0.504 | +0.0021 (-0.0151 to +0.0191) |
+| v0, mean of log-odds | 247 | 0.1665 | 0.506 | +0.0028 (-0.0144 to +0.0201) |
+| v0, capped 2-98% | 247 | 0.1658 | 0.504 | +0.0021 (-0.0150 to +0.0192) |
+| v0 + Platt scaling (5-fold CV) | 247 | 0.1669 | 0.503 | +0.0032 (-0.0133 to +0.0196) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 103 | 0.1565 | 0.482 | |
-| v0 | 103 | 0.1893 | 0.578 | +0.0328 (+0.0140 to +0.0520) |
+| Market price at collection | 104 | 0.1551 | 0.478 | |
+| v0 | 104 | 0.1876 | 0.574 | +0.0325 (+0.0140 to +0.0521) |
 
 ### v0: thin markets
 
@@ -36,7 +36,7 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 73 | 4% | 10% |
+| 0-10% | 74 | 4% | 9% |
 | 10-30% | 60 | 18% | 28% |
 | 30-50% | 39 | 38% | 44% |
 | 50-70% | 38 | 58% | 45% |
