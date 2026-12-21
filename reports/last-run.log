@@ -1,85 +1,82 @@
-== 2026-12-20T04:23:54+00:00 daily run
+== 2026-12-21T04:23:51+00:00 daily run
 Resolving…
-Resolved 6 of 384 open questions.
+Resolved 11 of 393 open questions.
 Collecting…
   Manifold: failed (400 Client Error: Bad Request for url: https://api.manifold.markets/v0/search-markets?term=&filter=open&contractType=BINARY&sort=close-date&limit=1000&offset=2000)
-  Polymarket: 4038 eligible markets
-  Kalshi: 7515 eligible markets
+  Polymarket: 3930 eligible markets
+  Kalshi: 7631 eligible markets
   Manifold: retrying in 5 minutes…
   Manifold: failed again (400 Client Error: Bad Request for url: https://api.manifold.markets/v0/search-markets?term=&filter=open&contractType=BINARY&sort=close-date&limit=1000&offset=2000); skipping it today
 Collected 15 new questions (7 liquid, 8 thin).
-Forecasting 208 questions with opus (5 samples each)…
+Forecasting 215 questions with opus (5 samples each)…
   research failed for polymarket:665224: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:5178322: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLWINS-27DET-11: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNBAFRANCHISECOST-31DEC26LV-B8: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLWINS-27PIT-9: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFLWINS-27DET-11: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4713962: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:2698546: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFLWINS-27PIT-9: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1426252: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:2698546: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXMEDIAGUESTKIMMEL-27-RYA: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXAISPIKE-27-1550: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:665243: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2749311: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLWINS-27NYJ-5: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLFFLEADERTOP-27DSTT3-BUF: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4226463: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:6975336: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXPJMEMERGENCY-26DEC31-T15: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:3380952: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:5609864: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:3380952: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLWINS-27NYG-11: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1105744: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:7404321: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:693519: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXSTARSHIPSPACE-26B-5: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:7404321: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4409829: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:6723101: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXSTARSHIPSPACE-26B-5: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:6656715: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:701726: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:6723101: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLTSPEC-27PHI-SBARKLEY26R75R75: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLWINS-27GB-8: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:5609932: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:701726: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNCAAFAWARD-26BROY-TBAT: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:5609932: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7538657: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2870597: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXARTISTSTREAMSY-TCREATE26DEC31-4.4B: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1811265: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:1693719: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXMODELHIGH-27-1550-CLAU: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXPRESRUNFIRSTD-28-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:1693719: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:700395: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:3005234: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXPRESRUNFIRSTD-28-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLWINS-27DEN-12: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXRECOGPALESTINE-27-SK: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:3005234: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:5634653: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXRECOGPALESTINE-27-SK: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXTRUMPRECESSAPPT-29-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:6328810: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFL1SEED-AFC26-DEN: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7287077: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXGOLDMON-26DEC3117-T4166.99: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7492312: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXYTVIEWSHIGH-TAY27JAN-17.2M: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2747468: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:4599796: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXYTVIEWSHIGH-TAY27JAN-17.2M: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLWINS-27SF-14: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXCOMEYREINSTATE-27: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:4599796: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:5194890: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:6993355: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXCOMEYREINSTATE-27: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXSOLMINMON-SOL-26DEC31-3500: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:6993355: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7003369: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXECONSTATCPI-27JAN13-E0.2: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXHEGSETHANNOUNCEOUT-26AUG-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2299960: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXFREEBUSES-26: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2300147: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXFREEBUSES-26: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4867452: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:921193: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXFTACOUNTRIES-27-EU: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4467397: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7476774: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLFFLEADERTOP-27WRT10-NCOLLINS12: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLWINS-27DAL-9: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1447975: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXFEDERALCHARGE-27JAN01-IOMA: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:3128768: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
@@ -92,15 +89,14 @@ Forecasting 208 questions with opus (5 samples each)…
   research failed for polymarket:1250957: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXMEMHOME-31DEC26-GT152000: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4366578: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNCAAWV-26-PITT: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:6999517: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNBAROTM-DEC26WEST-DPETERSON22: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLWINS-27CIN-10: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:5176828: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1919737: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXTBCOUNT-27JAN01-A11000: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:4838444: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNCAAFFINALIST-27-UTAH: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:4838444: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4178748: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXBEZELP-NAUT-27: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXTESLASEMI-27JAN-0: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
@@ -130,7 +126,6 @@ Forecasting 208 questions with opus (5 samples each)…
   research failed for kalshi:KXYTVIEWSHIGH-MOR27JAN-5.5M: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:802374: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1831761: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNCAAFFCS-27-SFA: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXLEBUSFLIGHT-27-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:701503: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXLUTNICKOUT-26SEP-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
@@ -149,14 +144,14 @@ Forecasting 208 questions with opus (5 samples each)…
   research failed for kalshi:KXSYRIA-26-27: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:3764432: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNCAAFGAME-26DEC29ECUSCAR-ECU: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:694160: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXINXY-26DEC31H1600-B6300: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLFFLEADERTOP-27TET3-TKELCE87: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:694160: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:3392720: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFLFFLEADERTOP-27TET3-TKELCE87: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXCOMPANYLAYOFF-27JAN01-GOOG: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:665369: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLFFLEADERTOP-27WRT5-CTATE14: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7371820: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFLFFLEADERTOP-27WRT5-CTATE14: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXTRUMPAPPROVALBELOW-26DEC31-36: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXJENSENOUT-26: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXARTISTSTREAMSY-JAMESH26DEC31-700.0M: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
@@ -175,26 +170,25 @@ Forecasting 208 questions with opus (5 samples each)…
   research failed for polymarket:776464: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7780186: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNFLWINS-27WAS-7: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:1321868: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXMOUNTAINDEWPOS-03JAN27B-T93P5: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFL1SEED-NFC26-SF: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:1321868: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:5865757: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:1048199: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNFL1SEED-NFC26-SF: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXRT-PEN-90: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:1048199: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:3503153: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXSHOWENDHAUNTEDHOTEL-27: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXBBSINGLE-27JAN02UND-7T10: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:1553591: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:3503216: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXNFLWINS-27CHI-15: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:6263054: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7278001: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:6263054: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXBTCHIT60K-01JAN270000-6000000-YES: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXUSPPIYOY-27JAN14-T5.7: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:665727: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:3503747: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXUST10AM-26DEC31-T5.06: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXNYCDELIVERYACT-27-DPA: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXUST10AM-26DEC31-T5.06: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2420428: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7592448: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXHIVISITORSPEND-27JAN29-T21.7531: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
@@ -202,11 +196,9 @@ Forecasting 208 questions with opus (5 samples each)…
   research failed for polymarket:6424800: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:6390706: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXSUBWAY-27-4.19: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXEFOOTBALLGAME-26DEC192318JOSHSHEE-SHEE: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for polymarket:6531068: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXAIMILLENNIUM-29-27JAN01: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:6531068: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:4867865: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
-  research failed for kalshi:KXAAAGASCDHI-26DEC20-LD: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXSDCORNYIELD-27JAN31-T150: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2365869: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:7107375: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
@@ -217,12 +209,27 @@ Forecasting 208 questions with opus (5 samples each)…
   research failed for kalshi:KXBEERARRAY-10JAN27-T88: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for kalshi:KXAINEURALESE-27: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
   research failed for polymarket:2379001: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:1353324: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:7669610: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXURBNCC-05JAN27B-T101: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXFEATURETRAVISSCOTT-27-DON: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:7335945: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:7150902: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNCAAFGAME-26DEC26MINNUCF-UCF: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXXRPMAXMON-XRP-26DEC31-100: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:2184331: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:941765: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXMPOXCOUNT-27JAN01-A15: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNCAAFDRAFTDECLARE-27JSMI-Y: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:7336002: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for polymarket:1560230: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
+  research failed for kalshi:KXNOTE10Y-26DEC31-T4.74: claude reported an error: Authentication error · Claude Code isn't signed in inside this container, so a retry won't help · Do the work with your own tools or subagents instead
 Plan usage this run: 0 Claude calls (≈$0.00 at API prices, not billed on a plan)
 # Forecaster scorecard
 
-Generated 2026-12-20T04:33:55+00:00. Lower Brier and log loss are better.
+Generated 2026-12-21T04:34:15+00:00. Lower Brier and log loss are better.
 
-Questions collected: 675. Resolved yes/no: 278. Voided: 4.
+Questions collected: 690. Resolved yes/no: 289. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
@@ -232,32 +239,32 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 247 | 0.1637 | 0.490 | |
-| v0 (median) | 247 | 0.1658 | 0.504 | +0.0021 (-0.0151 to +0.0191) |
-| v0, mean of log-odds | 247 | 0.1665 | 0.506 | +0.0028 (-0.0144 to +0.0201) |
-| v0, capped 2-98% | 247 | 0.1658 | 0.504 | +0.0021 (-0.0150 to +0.0192) |
-| v0 + Platt scaling (5-fold CV) | 247 | 0.1669 | 0.503 | +0.0032 (-0.0133 to +0.0196) |
+| Market price at collection | 250 | 0.1657 | 0.497 | |
+| v0 (median) | 250 | 0.1672 | 0.507 | +0.0015 (-0.0153 to +0.0177) |
+| v0, mean of log-odds | 250 | 0.1679 | 0.510 | +0.0022 (-0.0148 to +0.0185) |
+| v0, capped 2-98% | 250 | 0.1673 | 0.508 | +0.0016 (-0.0153 to +0.0177) |
+| v0 + Platt scaling (5-fold CV) | 250 | 0.1673 | 0.503 | +0.0016 (-0.0146 to +0.0169) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 104 | 0.1551 | 0.478 | |
-| v0 | 104 | 0.1876 | 0.574 | +0.0325 (+0.0140 to +0.0521) |
+| Market price at collection | 106 | 0.1604 | 0.494 | |
+| v0 | 106 | 0.1921 | 0.586 | +0.0317 (+0.0142 to +0.0511) |
 
 ### v0: thin markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 143 | 0.1700 | 0.499 | |
-| v0 | 143 | 0.1500 | 0.452 | -0.0200 (-0.0448 to +0.0053) |
+| Market price at collection | 144 | 0.1696 | 0.499 | |
+| v0 | 144 | 0.1489 | 0.450 | -0.0207 (-0.0464 to +0.0044) |
 
 ### v0: calibration
 
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
-| 0-10% | 74 | 4% | 9% |
-| 10-30% | 60 | 18% | 28% |
+| 0-10% | 75 | 4% | 9% |
+| 10-30% | 62 | 18% | 29% |
 | 30-50% | 39 | 38% | 44% |
 | 50-70% | 38 | 58% | 45% |
 | 70-90% | 26 | 79% | 88% |
