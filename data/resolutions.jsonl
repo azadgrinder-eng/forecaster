@@ -308,3 +308,7 @@
 {"qid": "kalshi:KXBTCPRICE-40000-26DEC20", "outcome": "no", "resolved_seen_at": "2026-12-22T04:25:30+00:00"}
 {"qid": "polymarket:4895505", "outcome": "yes", "resolved_seen_at": "2026-12-22T04:25:33+00:00"}
 {"qid": "polymarket:916715", "outcome": "no", "resolved_seen_at": "2026-12-22T04:25:37+00:00"}
+{"qid": "kalshi:KX20SONG-26DEC26-LIN", "outcome": "no", "resolved_seen_at": "2026-12-23T04:23:58+00:00"}
+{"qid": "polymarket:5676989", "outcome": "yes", "resolved_seen_at": "2026-12-23T04:24:23+00:00"}
+{"qid": "polymarket:676812", "outcome": "yes", "resolved_seen_at": "2026-12-23T04:25:42+00:00"}
+{"qid": "kalshi:KXAIMILLENNIUM-29-27JAN01", "outcome": "yes", "resolved_seen_at": "2026-12-23T04:26:26+00:00"}
