@@ -1,8 +1,8 @@
 # Forecaster scorecard
 
-Generated 2026-12-23T05:06:32+00:00. Lower Brier and log loss are better.
+Generated 2026-12-24T04:58:22+00:00. Lower Brier and log loss are better.
 
-Questions collected: 720. Resolved yes/no: 304. Voided: 4.
+Questions collected: 735. Resolved yes/no: 305. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
