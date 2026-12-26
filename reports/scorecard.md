@@ -1,8 +1,8 @@
 # Forecaster scorecard
 
-Generated 2026-12-25T05:22:23+00:00. Lower Brier and log loss are better.
+Generated 2026-12-26T04:34:28+00:00. Lower Brier and log loss are better.
 
-Questions collected: 750. Resolved yes/no: 306. Voided: 4.
+Questions collected: 765. Resolved yes/no: 309. Voided: 4.
 
 ## Agreement check (no waiting needed)
 
@@ -12,18 +12,18 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 259 | 0.1707 | 0.510 | |
-| v0 (median) | 259 | 0.1723 | 0.518 | +0.0016 (-0.0158 to +0.0187) |
-| v0, mean of log-odds | 259 | 0.1729 | 0.521 | +0.0022 (-0.0152 to +0.0193) |
-| v0, capped 2-98% | 259 | 0.1723 | 0.519 | +0.0016 (-0.0158 to +0.0187) |
-| v0 + Platt scaling (5-fold CV) | 259 | 0.1714 | 0.511 | +0.0007 (-0.0157 to +0.0165) |
+| Market price at collection | 260 | 0.1701 | 0.508 | |
+| v0 (median) | 260 | 0.1717 | 0.517 | +0.0016 (-0.0153 to +0.0183) |
+| v0, mean of log-odds | 260 | 0.1723 | 0.519 | +0.0023 (-0.0147 to +0.0188) |
+| v0, capped 2-98% | 260 | 0.1717 | 0.517 | +0.0017 (-0.0153 to +0.0183) |
+| v0 + Platt scaling (5-fold CV) | 260 | 0.1712 | 0.513 | +0.0011 (-0.0150 to +0.0171) |
 
 ### v0: liquid markets
 
 | Forecaster | n | Brier | Log loss | Brier minus market (90% CI) |
 | --- | --- | --- | --- | --- |
-| Market price at collection | 110 | 0.1718 | 0.524 | |
-| v0 | 110 | 0.2052 | 0.616 | +0.0334 (+0.0150 to +0.0542) |
+| Market price at collection | 111 | 0.1703 | 0.520 | |
+| v0 | 111 | 0.2036 | 0.612 | +0.0332 (+0.0146 to +0.0537) |
 
 ### v0: thin markets
 
@@ -37,7 +37,7 @@ On 209 liquid markets, v0 sits on average **8.7 points** from the market price r
 | Forecast range | n | Avg forecast | Actually happened |
 | --- | --- | --- | --- |
 | 0-10% | 78 | 4% | 9% |
-| 10-30% | 66 | 18% | 32% |
+| 10-30% | 67 | 18% | 31% |
 | 30-50% | 39 | 38% | 44% |
 | 50-70% | 39 | 58% | 44% |
 | 70-90% | 27 | 80% | 85% |
