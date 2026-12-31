@@ -338,3 +338,5 @@
 {"qid": "polymarket:7404321", "outcome": "no", "resolved_seen_at": "2026-12-30T04:25:34+00:00"}
 {"qid": "kalshi:KXNCAAFGAME-26DEC29ECUSCAR-ECU", "outcome": "no", "resolved_seen_at": "2026-12-30T04:26:21+00:00"}
 {"qid": "kalshi:KXBBSINGLE-27JAN02UND-7T10", "outcome": "yes", "resolved_seen_at": "2026-12-30T04:26:39+00:00"}
+{"qid": "kalshi:KXVETOCOUNT-27JAN-3", "outcome": "yes", "resolved_seen_at": "2026-12-31T04:24:23+00:00"}
+{"qid": "kalshi:KXNCAAFGAME-26DEC30MIAUTAH-MIA", "outcome": "no", "resolved_seen_at": "2026-12-31T04:26:42+00:00"}
